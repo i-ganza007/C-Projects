@@ -1,0 +1,15 @@
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\Imposter\imposterProj\bin\Debug\net10.0\imposterProj.exe
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\Imposter\imposterProj\bin\Debug\net10.0\imposterProj.deps.json
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\Imposter\imposterProj\bin\Debug\net10.0\imposterProj.runtimeconfig.json
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\Imposter\imposterProj\bin\Debug\net10.0\imposterProj.dll
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\Imposter\imposterProj\bin\Debug\net10.0\imposterProj.pdb
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\Imposter\imposterProj\obj\Debug\net10.0\imposterProj.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\Imposter\imposterProj\obj\Debug\net10.0\imposterProj.AssemblyInfoInputs.cache
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\Imposter\imposterProj\obj\Debug\net10.0\imposterProj.AssemblyInfo.cs
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\Imposter\imposterProj\obj\Debug\net10.0\imposterProj.csproj.CoreCompileInputs.cache
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\Imposter\imposterProj\obj\Debug\net10.0\imposterProj.sourcelink.json
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\Imposter\imposterProj\obj\Debug\net10.0\imposterProj.dll
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\Imposter\imposterProj\obj\Debug\net10.0\refint\imposterProj.dll
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\Imposter\imposterProj\obj\Debug\net10.0\imposterProj.pdb
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\Imposter\imposterProj\obj\Debug\net10.0\imposterProj.genruntimeconfig.cache
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\Imposter\imposterProj\obj\Debug\net10.0\ref\imposterProj.dll
