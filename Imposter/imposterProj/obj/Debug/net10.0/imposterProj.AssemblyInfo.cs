@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("imposterProj")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9edb8e371f1cf016373b36cef22a7e6cbcc08e62")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d7d6816ac84588916644197f33d693ef5dcb0c05")]
 [assembly: System.Reflection.AssemblyProductAttribute("imposterProj")]
 [assembly: System.Reflection.AssemblyTitleAttribute("imposterProj")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

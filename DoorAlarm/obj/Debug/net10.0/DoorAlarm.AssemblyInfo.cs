@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DoorAlarm")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8bbd9b5b8c73f9a2361ddbf71e6d37633ff8c309")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d7d6816ac84588916644197f33d693ef5dcb0c05")]
 [assembly: System.Reflection.AssemblyProductAttribute("DoorAlarm")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DoorAlarm")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
