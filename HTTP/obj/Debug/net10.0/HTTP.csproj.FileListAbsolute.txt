@@ -1,0 +1,15 @@
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\HTTP\obj\Debug\net10.0\HTTP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\HTTP\obj\Debug\net10.0\HTTP.AssemblyInfoInputs.cache
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\HTTP\obj\Debug\net10.0\HTTP.AssemblyInfo.cs
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\HTTP\obj\Debug\net10.0\HTTP.csproj.CoreCompileInputs.cache
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\HTTP\obj\Debug\net10.0\HTTP.sourcelink.json
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\HTTP\bin\Debug\net10.0\HTTP.exe
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\HTTP\bin\Debug\net10.0\HTTP.deps.json
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\HTTP\bin\Debug\net10.0\HTTP.runtimeconfig.json
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\HTTP\bin\Debug\net10.0\HTTP.dll
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\HTTP\bin\Debug\net10.0\HTTP.pdb
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\HTTP\obj\Debug\net10.0\HTTP.dll
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\HTTP\obj\Debug\net10.0\refint\HTTP.dll
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\HTTP\obj\Debug\net10.0\HTTP.pdb
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\HTTP\obj\Debug\net10.0\HTTP.genruntimeconfig.cache
+C:\Users\HP\OneDrive\Desktop\Back_Projects\C-Projects\HTTP\obj\Debug\net10.0\ref\HTTP.dll
